@@ -58,9 +58,11 @@ function addTodo() {
 
 // Delete todo
 function deleteTodo(id) {
-    // TODO: Implement this function
-    // 1. Remove the todo with the given id from the todos array
-    // 2. Call renderTodos() to update the display
+    todos = todos.filter(function (todo) {
+        return todo.id !== id;
+    });
+
+    renderTodos();
 }
 
 // TODO: Add a click event listener to the add button that calls addTodo
