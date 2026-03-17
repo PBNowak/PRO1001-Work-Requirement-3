@@ -42,13 +42,18 @@ function renderTodos() {
 
 // Add todo
 function addTodo() {
-    // TODO: Implement this function
-    // 1. Get the text from the input field
-    // 2. If the text is not empty:
-    //    a. Create a new todo object with a unique id and the input text
-    //    b. Add the new todo object to the todos array
-    //    c. Clear the input field
-    //    d. Call renderTodos() to update the display
+    const text = todoInput.value.trim();
+
+    if (text !== "") {
+        const newTodo = {
+            id: Date.now(),
+            text: text
+        };
+
+        todos.push(newTodo);
+        todoInput.value = "";
+        renderTodos();
+    }
 }
 
 // Delete todo
