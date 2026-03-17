@@ -71,3 +71,21 @@ h1 {
     border-radius: 3px;
     cursor: pointer;
 }
+.delete-btn {
+  margin-left: 10px;
+  padding: 5px 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
